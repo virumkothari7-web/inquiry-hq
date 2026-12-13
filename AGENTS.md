@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+
+- Keep shared inquiry validation in `src/lib/inquiry-core.ts` and app data operations in `src/lib/inquiries.functions.ts`; server-side validation and handler-only privileged access prevent public inquiry access from bypassing privacy controls.
